@@ -1,0 +1,12 @@
+extends layout
+
+block content
+  h1= title
+  p クラウドコンピューティング
+  hr
+  
+  h2 今日のあなたの運勢は...
+  div(style="font-size: 32px; color: #ff4500; font-weight: bold; margin: 20px 0;")
+    p= omikujiResult
+  
+  p (ブラウザの「更新ボタン」を押すと，サーバーが新しく占ってくれます！)
